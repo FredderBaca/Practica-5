@@ -1,0 +1,41 @@
+<h1 style="font-size: 36px; color: black;">Segundo Controlador</h1>
+<h2 style="font-size: 24px; color: black;">hashes</h2>
+
+<style>
+  table {
+    width: 60%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    color: black; /* todo el texto en negro */
+  }
+
+  th, td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: left;
+  }
+
+  td.campo {
+    background-color: #007BFF; /* fondo azul */
+    color: black; /* texto negro */
+    font-weight: bold;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  tr:hover {
+    background-color: #eaeaea;
+  }
+</style>
+
+<table>
+  <% @persona.each do |clave, valor| %>
+    <tr>
+      <td class="campo"><%= clave.to_s.capitalize %></td>
+      <td><%= valor %></td>
+    </tr>
+  <% end %>
+</table>
